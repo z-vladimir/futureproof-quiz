@@ -1,0 +1,22 @@
+@use "@/shared/assets/styles" as *;
+
+.content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-sm;
+
+    @include media-breakpoint-up(md) {
+        gap: $spacing-md;
+    }
+}
+
+.description {
+    font-size: $fs-md;
+    font-weight: $fw-black;
+}
+
+.icon {
+    margin: 0 auto;
+}
